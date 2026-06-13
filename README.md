@@ -2,15 +2,17 @@
 
 
 ### Me chamo Larissa Teodoro 🎓
-:computer: Cientista de Dados | Engenheira de dados | DataOps | Problem Solver
+:computer: GTM Engineer | AI Agents para SaaS B2B | Automações que escalam sem headcount
+
 
 
 
 ### Sobre mim ⤵️
-Com uma abordagem multidisciplinar, combino experiência de cientista e engenheira de dados para impulsionar o crescimento e a eficiência das empresas. 
-Desenvolvo algoritmos de machine learning, produtos de dados e pipelines de análise robustos e eficientes, capacitando empresas a tomar decisões estratégicas. Com foco em resultados tangíveis, colaboro diretamente com lideranças estratégicas para transformar problemas complexos em soluções inteligentes.
+Sistemas que rodam, escalam e geram resultado mensurável sem adicionar headcount.
 
-Carrego visão de negócio e coordeno equipes multifuncionais que promovem inovação e excelência técnica. 
+Minha trajetória: BI → data engineering → GTM Engineer → LLMOps. Isso significa que entendo a camada de dados que alimenta a inteligência, a inteligência que gera o insight, e o insight que move a receita.
+
+Casos recentes: +103% conversão, −25% custo de infra, −44h de trabalho manual por ciclo, churn detectado 38 dias antes do cancelamento.
 
 
  

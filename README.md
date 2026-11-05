@@ -11,8 +11,6 @@ Hoje projeto e opero agentes de IA confiáveis em produção, com uma convicçã
 
 Já construí dados para e-commerce, telecom e mobilidade: de pipelines à camada semântica que sustenta decisão, incluindo métricas de saúde de SaaS (MRR, ARR, NDR, GRR, ARPA, LTV, CAC) e processos que enxugam operação — como um handoff pós-venda que levava 15 dias, redesenhado pelo processo.
 
-Casos recentes: **+103% de conversão · −25% de custo de infra · −44h de trabalho manual por ciclo · churn detectado 38 dias antes do cancelamento.**
-
 ### O que eu faço
 
 - 🤖 Agentes de IA em produção: arquitetura, orquestração e monitoramento de qualidade
